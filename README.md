@@ -4,6 +4,8 @@
 
 This README documents the project purpose, data pipeline, methodology, visualisations, key findings and answers to every research question.
 
+> **Note:** Follow [this link](https://abdulbasit-ogunrinu.github.io/Nigeria-Inflation-Cost-of-Living-Pulse/dashboard.html) to view the live dashboard.
+
 ---
 
 ## 1. Project overview
@@ -453,6 +455,7 @@ The main findings are:
 
 A responsive one-page dashboard was built from the final cleaned outputs using a modern card layout and Montserrat typography.
 
+- Live dashboard: [dashboard.html](https://abdulbasit-ogunrinu.github.io/Nigeria-Inflation-Cost-of-Living-Pulse/dashboard.html)
 - Static HTML: [`outputs/dashboard.html`](outputs/dashboard.html)
 - PNG image: [`outputs/dashboard.png`](outputs/dashboard.png)
 
