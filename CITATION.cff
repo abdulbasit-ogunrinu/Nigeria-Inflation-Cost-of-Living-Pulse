@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis, please cite it as below."
+title: "Nigeria Inflation and Cost-of-Living Pulse"
+abstract: "Monthly NBS CPI analysis for Nigeria from January 2019 to October 2026, covering headline, food and core inflation, COICOP division contributions, and state-level dispersion."
+authors:
+  - family-names: "Ogunrinu"
+    given-names: "Abdulbasit"
+    alias: "abdulbasit-ogunrinu"
+    website: "https://github.com/abdulbasit-ogunrinu"
+repository-code: "https://github.com/abdulbasit-ogunrinu/Nigeria-Inflation-Cost-of-Living-Pulse"
+url: "https://abdulbasit-ogunrinu.github.io/Nigeria-Inflation-Cost-of-Living-Pulse/dashboard.html"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-02"
